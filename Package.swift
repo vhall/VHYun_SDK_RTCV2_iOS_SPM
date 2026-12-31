@@ -12,7 +12,7 @@ let package = Package(
             targets: ["VHRTCV2","VHWebRTC"]
         ),
         .library(
-            name: "VHPublish_DEP",
+            name: "VHRTCV2_DEP",
             targets: ["TencentDepend"]
         )
     ],
@@ -25,12 +25,12 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VHRTCV2",
-            url: "https://github.com/vhall/VHYun_SDK_RTCV2_iOS_SPM/releases/download/3.2.32/VHRTCV2.xcframework.zip",
+            url: "https://github.com/vhall/VHYun_SDK_RTCV2_iOS_SPM/releases/download/3.2.33/VHRTCV2.xcframework.zip",
             checksum: "daef13d09c2129edcbd043672cff4817784a81017caedb89c44f488014ab74c7"
         ),
-      .binaryTarget(
+       .binaryTarget(
             name: "VHWebRTC",
-            url: "https://github.com/vhall/VHYun_SDK_RTCV2_iOS_SPM/releases/download/3.2.32/VHWebRTC.xcframework.zip",
+            url: "https://github.com/vhall/VHYun_SDK_RTCV2_iOS_SPM/releases/download/3.2.33/VHWebRTC.xcframework.zip",
             checksum: "094b0ed4a8764a492cfe21dda5409c8908cc193892b865dc60567c003ac620e9"
         ),
         .target(
